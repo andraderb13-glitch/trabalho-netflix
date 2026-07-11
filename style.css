@@ -1,0 +1,61 @@
+*{margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+body{
+    background-color: #141414;
+    color: #000000;
+    font-family: 'Poppins', sans-serif;
+}
+h1{
+    display: flex;
+    margin: 10px;
+}
+ul{
+    display:flex;
+    list-style: none;
+    margin: 20px;
+    padding: 30px;
+    justify-content: space-between;
+
+}
+li{
+    
+    display: flex;
+    margin: 10px;
+    padding: 25px;
+    align-items: center;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+button{
+    background-color: #252424;
+    color: #ffffff;
+    border: none;
+    padding: 10px 10px;
+    border-radius: 5px;
+    cursor: pointer;  
+     align-items: center;  
+}
+
+button:hover{
+    background-color: #6f6d6d;
+    transition: 0.5s;
+    transform: scale(1.1);
+
+}
+
+
+li{
+    flex-direction: column;
+    align-items: center;
+    button-align: center;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    button-align: center;
+}
