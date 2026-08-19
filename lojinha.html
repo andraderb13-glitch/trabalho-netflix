@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>netflix</title>
+    <link rel="stylesheet" href="style.css">
+    <h1><img src="logoandusers/Fakeflix_readme-Photoroom.png" width="250" height="100" alt="logo"></h1>
+
+    <h1><a href="lojinha.html" target="_self"><button class="botao-loja"> 
+        <i class="bi bi-cart3"></i>
+        <span>Loja</span>
+        <img src="produtosandloja/t.png" alt="foto">
+    </button></a></h1>
+</head>
+
+<body>
+
+    <header class="topo-pagina">
+        <div class="logo">
+            <img src="logoandusers/Fakeflix_readme-Photoroom.png" width="250" height="100" alt="logo">
+        </div>
+        
+        <div class="menu-direito">
+            <a href="home.html" target="_self">
+                <button class="botao-loja"> 
+                    <i class="bi bi-cart3"></i>
+                    <span>HOME</span>
+                </button>
+            </a>
+        </div>
+    </header>
+
+    <main class="conteudo-principal">
+        
+        <section class="secao-produtos">
+            <ul class="lista-produtos">
+                <li>
+                    <button class="btn-adicionar" data-nome="ÁGUA POTÁVEL" data-preco="5.50">
+                        <p>ÁGUA POTÁVEL</p>
+                        <span class="preco-vitrine">R$ 5,50</span>
+                        <img src="produtosandloja/sogay-reproducao.webp" alt="foto">
+                    </button>
+                </li>
+                <li>
+                    <button class="btn-adicionar" data-nome="CAPINHA DE APARELHO" data-preco="45.00">
+                        <p>CAPINHA DE APARELHO EX-PRESIDENCIAL</p>
+                        <span class="preco-vitrine">R$ 45,00</span>
+                        <img src="produtosandloja/WhatsApp-Image-20160607-1.jpeg" alt="foto">
+                    </button>
+                </li>
+                <li>
+                    <button class="btn-adicionar" data-nome="BATATA FRITA" data-preco="12.00">
+                        <p>BATATA FRITA INDIVIDUAL</p>
+                        <span class="preco-vitrine">R$ 12,00</span>
+                        <img src="produtosandloja/48c3085ac783f15fed27c66841.jpg" alt="foto">
+                    </button>
+                </li>
+                <li>
+                    <button class="btn-adicionar" data-nome="PÓ" data-preco="25.00">
+                        <p>PÓ</p>
+                        <span class="preco-vitrine">R$ 25,00</span>
+                        <img src="produtosandloja/dbcfe75f64bd8f8ecbf30993da.jpg" alt="foto">
+                    </button>
+                </li>
+            </ul>
+        </section>
+
+        <aside class="carrinho-sidebar">
+            <h2 class="titulo-carrinho">Seu Carrinho</h2>
+            
+            <ul class="itens-carrinho" id="lista-carrinho">
+            </ul>
+
+            <div class="rodape-carrinho">
+                <div class="total-carrinho">
+                    Total: <span id="valor-total">R$ 0,00</span>
+                </div>
+                <button class="btn-finalizar">Finalizar Compra</button>
+            </div>
+        </aside>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>

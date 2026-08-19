@@ -10,6 +10,26 @@ body {
     font-family: 'Poppins', sans-serif;
 }
 
+.botao-loja {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px; 
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+
+.botao-loja i {
+    font-size: 1.2rem; 
+}
+
+.botao-loja img {
+    height: 20px; 
+    width: auto;
+}
+
+
 h1 {
     display: flex;
     margin: 10px;
@@ -80,7 +100,7 @@ p {
     justify-content: center;
     margin: 20px;
     color: #eef0f0;
-    font-size: 30px;
+    font-size: 10px;
 }
 
 h4 {
@@ -89,4 +109,92 @@ h4 {
     margin: 20px;
     color: #eef0f0;
     font-size: 30px;
+}
+.topo-pagina {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 10px 40px;             
+    background-color: #141414;     
+}
+
+.botao-loja {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;                       
+    padding: 10px 20px;
+    background-color: #E50914;      
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.botao-loja i {
+    font-size: 1.2rem;              
+}
+
+.lista-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 40px;
+}
+
+.lista-produtos button {
+    cursor: pointer;
+    padding: 10px;
+}
+
+.lista-produtos img {
+    max-width: 150px;
+    height: auto;
+    display: block;
+    margin-top: 10px;
+}
+
+.preco-vitrine {
+    display: block;
+    color: #f30000; 
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.preco-carrinho {
+    display: block;
+    font-size: 0.85rem;
+    color: #f30000;
+    margin-top: 4px;
+}
+
+.total-carrinho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f30000;
+    color: #fff;
+    font-weight: bold;
+}
+
+.total-valor {
+    font-size: 1.2rem;
+       display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f30000;
+    color: #fff;
+    font-weight: bold;
+}
+
+.carrinho-sidebar {
+    width: 1000px;
+    background-color: #e97070;
+    padding: 20px;
+    border-radius: 8px;
 }
