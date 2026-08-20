@@ -1,31 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>netflix</title>
+    <title>Netflix - Loja</title>
+    <!-- <link rel="stylesheet" href="https://jsdelivr.net"> -->
     <link rel="stylesheet" href="style.css">
-    <h1><img src="logoandusers/Fakeflix_readme-Photoroom.png" width="250" height="100" alt="logo"></h1>
-
-    <h1><a href="lojinha.html" target="_self"><button class="botao-loja"> 
-        <i class="bi bi-cart3"></i>
-        <span>Loja</span>
-        <img src="produtosandloja/t.png" alt="foto">
-    </button></a></h1>
 </head>
-
 <body>
 
     <header class="topo-pagina">
-        <div class="logo">
-            <img src="logoandusers/Fakeflix_readme-Photoroom.png" width="250" height="100" alt="logo">
-        </div>
-        
-        <div class="menu-direito">
+        <div class="bloco-esquerda">
+            <div class="logo">
+                <img src="logoandusers/Fakeflix_readme-Photoroom.png" width="250" height="100" alt="logo">
+            </div>
             <a href="home.html" target="_self">
-                <button class="botao-loja"> 
-                    <i class="bi bi-cart3"></i>
+                <button class="botao-home-abaixo"> 
+                    <i class="bi bi-house"></i>
                     <span>HOME</span>
                 </button>
             </a>
@@ -71,13 +62,14 @@
             <h2 class="titulo-carrinho">Seu Carrinho</h2>
             
             <ul class="itens-carrinho" id="lista-carrinho">
+                <!-- Inserido via JavaScript -->
             </ul>
 
             <div class="rodape-carrinho">
                 <div class="total-carrinho">
                     Total: <span id="valor-total">R$ 0,00</span>
                 </div>
-                <button class="btn-finalizar">Finalizar Compra</button>
+                <button class="btn-finalizar" id="btn-finalizar">Finalizar Compra</button>
             </div>
         </aside>
 
@@ -85,3 +77,4 @@
 
     <script src="script.js"></script>
 </body>
+</html>
