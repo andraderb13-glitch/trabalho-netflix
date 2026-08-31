@@ -7,47 +7,119 @@
     <link rel="stylesheet" href="style-home.css">
 </head>
 <body>
-    
-    <h1>
-        <img src="logoandusers/Fakeflix_readme_Photoroom.png" width="250" height="100" alt="logo">
-    </h1>
+    <div class="pagina-home">
+        <header class="cabecalho-home">
+            <img src="logoandusers/Fakeflix.png" width="250" height="100" alt="Logo Fakeflix" class="logo-home">
 
-    <h2>Quem está assistindo?</h2>
-    <!-- Exibe os perfis criados -->
-    <ul id="lista-usuarios"></ul>
+        </header>
 
-    <!-- CONTAINER 1: FORMULÁRIO DE CADASTRO -->
-    <div class="container-cadastro" id="secao-cadastro">
-        <h3>Criar Novo Perfil</h3>
-        <input type="text" id="nome-cadastro" placeholder="Nome do perfil" required>
-        <input type="email" id="email-cadastro" placeholder="E-mail de acesso" required>
-        <input type="password" id="senha-cadastro" placeholder="Senha" required>
-        
-        <!-- MUDANÇA: Seleção de avatares integrada -->
-        <p style="margin: 10px 0; font-size: 12px; color: #fff;">Escolha seu avatar:</p>
-        <div class="selecao-avatar" style="display: flex; gap: 10px; margin-bottom: 15px;">
-            <img src="logoandusers/drag2.webp" class="avatar-opcao selecionado" onclick="selecionarAvatar(this)" style="cursor:pointer; border: 3px solid #E50914;">
-            <img src="logoandusers/drag1.jpg" class="avatar-opcao" onclick="selecionarAvatar(this)" style="cursor:pointer; border: 3px solid transparent;">
-            <img src="logoandusers/drag4.jpg" class="avatar-opcao" onclick="selecionarAvatar(this)" style="cursor:pointer; border: 3px solid transparent;">
-            <img src="logoandusers/images.jpg" class="avatar-opcao" onclick="selecionarAvatar(this)" style="cursor:pointer; border: 3px solid transparent;">
-        </div>
+        <main>
 
-        <button class="btn-cadastrar" onclick="salvarNovoUsuario()">Cadastrar</button>
+            <h2>Quem está assistindo?</h2>
+            <ul id="lista-usuarios" class="lista-usuarios">
+               
+            </ul>
+
+            <!-- ============================= -->
+            <!-- ÁREA DE CADASTRO -->
+            <!-- ============================= -->
+
+            <div class="container-cadastro" id="secao-cadastro">
+
+                <h3>Criar Novo Perfil</h3>
+
+                <input type="text" id="nome-cadastro" placeholder="Nome do perfil" required>
+
+                <input type="email" id="email-cadastro" placeholder="E-mail de acesso" required>
+
+                <input type="password" id="senha-cadastro" placeholder="Senha" required>
+
+                <p class="texto-avatar">
+                    Escolha seu avatar:
+                </p>
+
+                <div class="selecao-avatar">
+
+                    <img src="logoandusers/drag2.webp" class="avatar-opcao selecionado" onclick="selecionarAvatar(this)"
+                        alt="Avatar 1">
+
+                    <img src="logoandusers/drag1.jpg" class="avatar-opcao" onclick="selecionarAvatar(this)"
+                        alt="Avatar 2">
+
+                    <img src="logoandusers/drag4.jpg" class="avatar-opcao" onclick="selecionarAvatar(this)"
+                        alt="Avatar 3">
+
+                    <img src="logoandusers/images.jpg" class="avatar-opcao" onclick="selecionarAvatar(this)"
+                        alt="Avatar 4">
+
+                </div>
+
+                <button class="btn-cadastrar" onclick="salvarNovoUsuario()">
+                    Cadastrar
+                </button>
+
+            </div>
+
+            <!-- ============================= -->
+            <!-- ÁREA DE LOGIN -->
+            <!-- ============================= -->
+
+            <div class="container-cadastro" id="secao-login" style="display: none;">
+              
+
+                <h3>Confirmar Acesso</h3>
+               
+
+                <p id="nome-perfil-login" class="nome-login">
+                </p>
+               
+                <input type="password" id="senha-login" placeholder="Digite sua senha" required>
+              
+                <p id="mensagem-erro-login" class="mensagem-erro"></p>
+               
+                <button class="btn-cadastrar" onclick="validarAcessoLogin()">
+                    Entrar na Loja
+                </button>
+               
+                <button type="button" class="btn-voltar" onclick="cancelarLogin()">
+                    Voltar
+                </button>
+               
+            </div>
+            
+        </main>
+       
     </div>
 
-    <!-- CONTAINER 2: POP-UP DE LOGIN (SÓ APARECE AO CLICAR NO PERFIL) -->
-    <div class="container-cadastro" id="secao-login" style="display: none;">
-        <h3>Confirmar Acesso</h3>
-        <p id="nome-perfil-login" style="color: #E50914; font-weight: bold; font-size: 16px; margin: 5px;"></p>
-        <input type="password" id="senha-login" placeholder="Digite sua senha" required>
-        
-        <!-- MUDANÇA: Mensagem de erro em tela oculta por padrão -->
-        <p id="mensagem-erro-login" style="color: #ff3333; display: none; font-size: 12px; font-weight: bold; margin: 5px 0;"></p>
-        
-        <button class="btn-cadastrar" onclick="validarAcessoLogin()">Entrar na Loja</button>
-        <button type="button" onclick="cancelarLogin()" style="background:#333; color:#fff; width:100%; margin-top:5px;">Voltar</button>
+    <!-- ================================= -->
+    <!-- POP-UP PRINCIPAL -->
+    <!-- ================================= -->
+
+    <div id="modal-notificacao" class="modal-overlay">
+       
+
+        <div class="modal-caixa">
+
+            <button class="modal-fechar" onclick="fecharModal()">
+                ×
+            </button>
+
+            <h3 id="modal-titulo">
+                Fakeflix
+            </h3>
+
+            <p id="modal-mensagem">
+            </p>
+
+            <div id="modal-acoes" class="modal-acoes">
+            </div>
+
+        </div>
+
     </div>
 
     <script src="script-login.js"></script>
+
 </body>
+
 </html>

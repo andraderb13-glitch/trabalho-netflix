@@ -3,84 +3,343 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netflix - Loja</title>
-    <!-- <link rel="stylesheet" href="https://jsdelivr.net"> -->
+    <title>Fakeflix - Loja</title>
     <link rel="stylesheet" href="style-lojinha.css">
 </head>
+
 <body>
 
-    <header class="topo-pagina">
-        <div class="bloco-esquerda">
-            <div class="logo">
-                <img src="logoandusers/Fakeflix.png" width="250" height="100" alt="logo">
-            </div>
-            <a href="home.html" target="_self">
-                <button class="botao-home-abaixo"> 
-                    <i class="bi bi-house"></i>
-                    <span>HOME</span>
-                </button>
-            </a>
-        </div>
-          <div class="bloco-esquerda">
-        <!-- Nova tag para mostrar as boas-vindas customizadas -->
-        <h2 id="boas-vindas-usuario" style="color: white; margin: 0;">Olá!</h2>
-        
-    </div>
-    
-    </header>
+    <div class="pagina-loja">
 
-    <main class="conteudo-principal">
-        
-        <section class="secao-produtos">
-            <ul class="lista-produtos">
-                <li>
-                    <button class="btn-adicionar" data-nome="ÁGUA POTÁVEL" data-preco="5.50">
-                        <p>ÁGUA POTÁVEL</p>
-                        <span class="preco-vitrine">R$ 5,50</span>
-                        <img src="produtosandloja/sogay-reproducao.webp" alt="foto">
-                    </button>
-                </li>
-                <li>
-                    <button class="btn-adicionar" data-nome="CAPINHA DE APARELHO" data-preco="45.00">
-                        <p>CAPINHA DE APARELHO EX-PRESIDENCIAL</p>
-                        <span class="preco-vitrine">R$ 45,00</span>
-                        <img src="produtosandloja/WhatsApp-Image-20160607-1.jpeg" alt="foto">
-                    </button>
-                </li>
-                <li>
-                    <button class="btn-adicionar" data-nome="BATATA FRITA" data-preco="12.00">
-                        <p>BATATA FRITA INDIVIDUAL</p>
-                        <span class="preco-vitrine">R$ 12,00</span>
-                        <img src="produtosandloja/48c3085ac783f15fed27c66841.jpg" alt="foto">
-                    </button>
-                </li>
-                <li>
-                    <button class="btn-adicionar" data-nome="PÓ" data-preco="25.00">
-                        <p>PÓ</p>
-                        <span class="preco-vitrine">R$ 25,00</span>
-                        <img src="produtosandloja/dbcfe75f64bd8f8ecbf30993da.jpg" alt="foto">
-                    </button>
-                </li>
-            </ul>
-        </section>
+        <header class="topo-pagina">
 
-        <aside class="carrinho-sidebar">
-            <h2 class="titulo-carrinho">Seu Carrinho</h2>
-            
-            <ul class="itens-carrinho" id="lista-carrinho">
-                <!-- Inserido via JavaScript -->
-            </ul>
+            <div class="bloco-esquerda">
 
-            <div class="rodape-carrinho">
-                <div class="total-carrinho">
-                    Total: <span id="valor-total">R$ 0,00</span>
+                <div class="logo">
+
+                    <img src="logoandusers/Fakeflix.png" alt="Logo Fakeflix">
+
                 </div>
-                <button class="btn-finalizar" id="btn-finalizar">Finalizar Compra</button>
-            </div>
-        </aside>
 
-    </main>
+                <a href="home.html" class="link-home">
+
+                    <span>⌂ HOME</span>
+
+                </a>
+
+            </div>
+
+
+            <div class="bloco-usuario">
+
+                <h2 id="boas-vindas-usuario">
+                    Olá!
+                </h2>
+
+            </div>
+            <div class="area-moedas">
+
+    <span>
+        🪙 Saldo:
+        <strong id="saldo-moedas">0</strong>
+        FakeCoins
+    </span>
+
+    <button
+        id="btn-ganhar-moedas"
+        class="btn-moedas">
+        🪙 Ganhar FakeCoins
+    </button>
+
+</div>
+
+        </header>
+
+
+        <main class="conteudo-principal">
+
+            <section class="area-vitrine">
+
+                <div class="titulo-secao">
+                    <h1>Loja Fakeflix</h1>
+                    <p>Escolha seus produtos</p>
+                </div>
+
+                <!-- ======================================
+                     PRODUTOS NORMAIS
+                     ====================================== -->
+
+
+                <h2 class="titulo-produtos">
+                    Produtos
+                </h2>
+
+
+                <ul class="lista-produtos">
+
+                    <li>
+                        <button class="btn-adicionar" data-nome="ÁGUA POTÁVEL" data-preco="5.50" data-tipo="produto">
+
+                            <p>ÁGUA POTÁVEL</p>
+
+                            <span class="preco-vitrine">
+                                R$ 5,50
+                            </span>
+
+                            <img src="produtosandloja/sogay-reproducao.webp" alt="Água potável">
+
+                        </button>
+                    </li>
+
+
+                    <li>
+                        <button class="btn-adicionar" data-nome="CAPINHA DE APARELHO" data-preco="45.00"
+                            data-tipo="produto">
+
+                            <p>CAPINHA DE APARELHO</p>
+
+                            <span class="preco-vitrine">
+                                R$ 45,00
+                            </span>
+
+                            <img src="produtosandloja/WhatsApp-Image-20160607-1.jpeg" alt="Capinha">
+
+                        </button>
+                    </li>
+
+
+                    <li>
+                        <button class="btn-adicionar" data-nome="BATATA FRITA" data-preco="12.00" data-tipo="produto">
+
+                            <p>BATATA FRITA INDIVIDUAL</p>
+
+                            <span class="preco-vitrine">
+                                R$ 12,00
+                            </span>
+
+                            <img src="produtosandloja/48c3085ac783f15fed27c66841.jpg" alt="Batata frita">
+
+                        </button>
+                    </li>
+
+
+                    <li>
+                        <button class="btn-adicionar" data-nome="PÓ" data-preco="25.00" data-tipo="produto">
+
+                            <p>PÓ</p>
+
+                            <span class="preco-vitrine">
+                                R$ 25,00
+                            </span>
+
+                            <img src="produtosandloja/dbcfe75f64bd8f8ecbf30993da.jpg" alt="Produto">
+
+                        </button>
+                    </li>
+
+                </ul>
+
+
+                <!-- ======================================
+                     PERSONALIZAÇÃO
+                     ====================================== -->
+
+
+                <h2 class="titulo-produtos">
+                    Personalize seu perfil
+                </h2>
+
+
+                <ul class="lista-produtos">
+
+                    <li>
+                        <button class="btn-adicionar produto-personalizacao" data-nome="MOLDURA VERMELHA"
+                            data-preco="15.00" data-tipo="personalizacao" data-personalizacao="moldura-vermelha">
+
+                            <p>MOLDURA VERMELHA</p>
+
+                            <span class="preco-vitrine">
+                                R$ 15,00
+                            </span>
+
+                            <div class="preview-personalizacao moldura-preview-vermelha">
+                                AVATAR
+                            </div>
+
+                        </button>
+                    </li>
+
+
+                    <li>
+                        <button class="btn-adicionar produto-personalizacao" data-nome="MOLDURA DOURADA"
+                            data-preco="20.00" data-tipo="personalizacao" data-personalizacao="moldura-dourada">
+
+                            <p>MOLDURA DOURADA</p>
+
+                            <span class="preco-vitrine">
+                                R$ 20,00
+                            </span>
+
+                            <div class="preview-personalizacao moldura-preview-dourada">
+                                AVATAR
+                            </div>
+
+                        </button>
+                    </li>
+
+
+                    <li>
+                        <button class="btn-adicionar produto-personalizacao" data-nome="MOLDURA AZUL" data-preco="18.00"
+                            data-tipo="personalizacao" data-personalizacao="moldura-azul">
+
+                            <p>MOLDURA AZUL</p>
+
+                            <span class="preco-vitrine">
+                                R$ 18,00
+                            </span>
+
+                            <div class="preview-personalizacao moldura-preview-azul">
+                                AVATAR
+                            </div>
+
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- ======================================
+                 CARRINHO
+                 ====================================== -->
+
+
+            <aside class="carrinho-sidebar">
+
+                <h2 class="titulo-carrinho">
+                    Seu Carrinho
+                </h2>
+
+
+                <ul class="itens-carrinho" id="lista-carrinho">
+                </ul>
+
+
+                <div class="rodape-carrinho">
+
+                    <div class="total-carrinho">
+
+                        <span>Total:</span>
+
+                        <span id="valor-total">
+                            R$ 0,00
+                        </span>
+
+                    </div>
+
+
+                    <button class="btn-finalizar" id="btn-finalizar">
+                        Finalizar Compra
+                    </button>
+
+                </div>
+
+            </aside>
+
+        </main>
+
+    </div>
+
+
+    <!-- ======================================
+         MODAL DA LOJA
+         ====================================== -->
+
+
+    <div id="modal-loja" class="modal-overlay">
+
+        <div class="modal-caixa">
+
+            <button class="modal-fechar" id="modal-fechar">
+                ×
+            </button>
+
+            <h2 id="modal-loja-titulo">
+                Fakeflix
+            </h2>
+
+            <p id="modal-loja-mensagem">
+            </p>
+
+            <button id="modal-loja-ok" class="btn-modal-ok">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+<!-- =====================================================
+     POP-UP DE NOTIFICAÇÃO
+     ===================================================== -->
+
+<div id="popup-notificacao" class="popup-overlay">
+
+    <div class="popup-caixa">
+
+        <h2 id="popup-titulo">Fakeflix</h2>
+        <p id="popup-mensagem"></p>
+
+        <button
+            id="popup-fechar"
+            class="popup-botao">
+            OK
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     JOGO DE FAKECOINS
+     ===================================================== -->
+
+<div id="jogo-overlay" class="popup-overlay">
+
+    <div class="jogo-caixa">
+
+        <h2>🪙 Pegue as FakeCoins!</h2>
+
+        <p>
+            Clique na moeda 10 vezes para ganhar
+            <strong>50 FakeCoins</strong>.
+        </p>
+
+        <div id="area-jogo">
+
+            <button id="moeda-jogo">
+                🪙
+            </button>
+
+        </div>
+
+        <p id="contador-jogo">
+            0 / 10
+        </p>
+
+        <button
+            id="fechar-jogo"
+            class="popup-fechar-secundario">
+            Sair
+        </button>
+
+    </div>
+
+</div>
 
     <script src="script.js"></script>
+
 </body>
+
 </html>
